@@ -282,7 +282,7 @@ Example projects will be published as separate repositories.
 
 The FPGA Explorer comes with a **USB-Blaster compatible programmer and cable**, so you have everything you need to start straight away.
 
-- 🛒 **Lectronz:** [HeliosArc shop](YOUR-LECTRONZ-LINK)
+- 🛒 **Lectronz:** [HeliosArc shop](https://lectronz.com/products/fpga-explorer-development-board-with-byte-blaster)
 - 🛒 **eBay (UK):** [FPGA Explorer Development Board](https://www.ebay.co.uk/itm/206586134438)
 
 ---
