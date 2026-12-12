@@ -291,7 +291,7 @@ The FPGA Explorer comes with a **USB-Blaster compatible programmer and cable**, 
 
 Copyright © 2026 HeliosArc.
 
-This project is licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
+This project is licensed under the [PolyForm Noncommercial License 1.0.0]([LICENSE](https://github.com/HeliosArcProjects/FPGA-Explorer-Development-Board-Hardware/blob/main/PolyForm%20NonCommercial%201.0.0.txt)).
 You are free to use, study and modify this code for personal, educational and
 non-commercial purposes.
 
