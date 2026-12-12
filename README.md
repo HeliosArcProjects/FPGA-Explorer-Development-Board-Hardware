@@ -289,6 +289,9 @@ The FPGA Explorer comes with a **USB-Blaster compatible programmer and cable**, 
 
 ## Licence
 
-YOUR-LICENCE-HERE
+Copyright © 2026 HeliosArc. All rights reserved.
 
-© HeliosArc. FPGA Explorer is designed in the United Kingdom.
+The schematics, datasheet and documentation in this repository are provided so that
+owners of the FPGA Explorer board can use and develop for it. You may view and refer to
+them for personal and educational use. You may not reproduce, manufacture or sell this
+design, or derivatives of it, without written permission from HeliosArc.
