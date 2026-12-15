@@ -22,6 +22,7 @@ This repository holds the hardware documentation for the board: datasheet, schem
 - [Getting Started](#getting-started)
 - [Project Ideas](#project-ideas)
 - [Documentation](#documentation)
+- [Learn with Our Udemy Courses](#learn-with-our-udemy-courses)
 - [Buy the Board](#buy-the-board)
 
 ---
@@ -275,6 +276,18 @@ Example projects will be published as separate repositories.
 | **Datasheet & schematics (PDF)** | [Download](https://1drv.ms/b/c/8cf56879ebacf464/IQAdOyVUrtt8SJ19jk6y6giFAdXhQ9AgLF0l3qxU9bFjpMI?e=ny4DLe) |
 | Cyclone 10 LP device documentation | [Intel website](https://www.intel.com/content/www/us/en/products/details/fpga/cyclone/10/lp.html) |
 | Quartus Prime Lite Edition | [Intel download centre](https://www.intel.com/content/www/us/en/software-kit/current/quartus-prime-lite.html) |
+
+---
+
+## Learn with Our Udemy Courses
+
+New to VHDL, or want to build the example projects from scratch? These step-by-step video courses use the FPGA Explorer board, so you can follow along line by line.
+
+| Course | What You'll Learn |
+|---|---|
+| 🎓 [**Learn FPGA Design With VHDL (Intel/Altera)**](https://www.udemy.com/course/learn-fpga-design-with-vhdl/) | VHDL and FPGA design fundamentals with Intel Quartus. The best place to start if you're new to FPGAs. |
+| 🎓 [**Build a USB CDC Device in VHDL – From Scratch on an FPGA**](https://www.udemy.com/course/usb-cdc-device-design-in-vhdl-from-first-principles/) | Design a USB Full-Speed CDC (virtual COM port) device entirely in VHDL, from first principles. |
+| 🎓 [**Build an FPGA Oscilloscope with VHDL and C#**](https://www.udemy.com/course/build-an-fpga-oscilloscope-with-vhdl-and-c/) | Capture analogue signals with the onboard ADC in VHDL, and build a C# PC application to display the waveforms. |
 
 ---
 
